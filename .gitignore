@@ -1,0 +1,7 @@
+.env
+.venv
+__pycache__
+*.csv
+**/*.csv
+TODO.txt
+.DS_Store
